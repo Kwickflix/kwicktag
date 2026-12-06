@@ -36,13 +36,17 @@
 - **Ebooks too.** A Books tab for EPUB files: edit the metadata and cover inside the file, fetch details from Goodreads, Hardcover, Google Books and Open Library, and export into the same tidy layout with an OPF beside each book. Kindle files (MOBI, AZW3) are read as they are, and the Convert tab turns them into EPUB.
 - **Comics and manga too.** A Comics tab for CBZ and CBR files: the ComicInfo.xml inside the archive (what Komga, Kavita and ComicRack read) is edited in place, with series, volume number, writer, publisher, genres and the cover. The Convert tab turns a CBR into a CBZ.
 - **Fetches metadata** from Audible, Podium, Soundbooth, GraphicAudio, Hardcover, Google Books and Open Library for audiobooks; from Goodreads, Hardcover, Google Books and Open Library for ebooks; and from MangaUpdates, AniList, MangaDex, MyAnimeList and Comic Vine for comics. You see the result before anything is written, and nothing is fetched unless you ask.
+- **Real chapter names.** *Fetch Chapters* lists every edition that has a chapter list (Audible for audiobooks; Open Library and Audible for ebooks; Wikipedia and MangaDex for comics) and shows how many of your file's chapter breaks line up with each one. Keep your own breaks and take the names, or take the edition's chapters whole. Codes like `REDRISING0302P05` and bare numbers are gone: at the very least every chapter reads "Chapter 1", "Chapter 2"... and Fetch Metadata tidies chapters that way on its own.
+- **See the chapters at a glance.** *View > Chapters* opens a box under the list with the highlighted book's chapters: start, length and name, with unsaved changes in blue.
 - **Merges parts** into one file. Drop a folder of chapter files, set the book's details once, and get a single M4B or MP3 with chapters.
-- **Exports a clean library**: `Author, First \ Title \ Title - Author.m4b` with the cover picture beside it. Ready for Audiobookshelf, Plex, Jellyfin or a plain folder.
+- **Exports a clean library**: `Author, First \ Title \ Title - Author.m4b` with the cover picture beside it. Ready for Audiobookshelf, Plex, Jellyfin or a plain folder. If a book is already there, skip it, add "(2)", or overwrite it. Exporting into the folder your library already lives in simply updates each book where it sits.
 - **Handles books sold in parts** (GraphicAudio's "Red Rising (1 of 2)", "(2 of 2)"). Keep each part its own book, grouped under one row in the list, numbered 1 and 1.5 so Audiobookshelf can tell them apart, and exported into one folder with the studio's tag: `Brown, Pierce \ Red Rising [GraphicAudio] \ Red Rising (1 of 2)`. Make your own groups with a right-click.
 - **Edits in bulk.** Select twenty books and change the author, series or genre on all of them at once.
 - **Fixes the new Audible codec.** Files in xHE-AAC, which Audiobookshelf, browsers and most players cannot play, are converted to ordinary AAC as they export. Plain AAC and MP3 files are never re-encoded.
 
 ![Fetch Metadata](screenshots/metadata.png)
+
+![Fetch Chapters](screenshots/chapters.png)
 
 ## Get Started
 
@@ -56,17 +60,28 @@ Everything it needs, FFmpeg included, is inside the folder. There is nothing els
 ## How to Use It
 
 - **Drop files, then press Fetch Metadata.** Pick the right match, tick the fields you want, Apply. Move to the next book with Next.
+- **Fetch Chapters** (beside Fetch Metadata) for real chapter names. Pick the edition that lines up best; *Use KwickTag Chapters* numbers them neatly instead.
 - **Save Tags** writes your changes into the files where they are. Nothing moves.
-- **Export** copies the books into the tidy folder layout, with the cover as a JPEG. Turn on *Delete Originals* if you want a move instead of a copy.
+- **Export** copies the books into the tidy folder layout, with the cover as a JPEG. Turn on *Delete Originals* if you want a move instead of a copy. The window shows every resulting path before anything is copied.
 - **Merge tab.** Drop a book that comes as many files. It groups them, you set the details, press Merge Selected. Or tick *Merge Parts on Export* to do it as part of an export.
 - **Convert tab.** Drop Kindle files or CBR comics, set the details, press Convert Selected. The EPUB appears on the Books tab, the CBZ on the Comics tab.
 - **Double-click a cell** to edit it right there, or double-click the format or codec for the full editor: description, identifiers, chapters, cover.
 - **Right-click the cover** in the side panel to search for other covers, import one, or remove it.
-- **Right-click the column headers** to choose which columns you see. Drag a column edge and the columns to its right slide along.
+- **Right-click the column headers** to choose which columns you see. Drag a column edge and the columns to its right slide along. The arrow beside *Title* opens or closes every group at once.
+
+![Export](screenshots/export.png)
+
+## Your Folders, Your Way
+
+Folder and file names come from patterns you set once in *Settings > Export*: author folder, book folder, file name, what to do with several authors, and whether studio editions get their tag on the folder. The Export window always shows the result before anything is copied.
+
+![Settings](screenshots/settings.png)
 
 ## Safe by Design
 
 KwickTag never rewrites audio. Every tag write goes to a copy first, is checked, and only then replaces the original. If anything goes wrong the original file is untouched. Originals are only deleted after an export, merge or conversion has been verified.
+
+An M4B carries two chapter lists, one for most players and one for Apple's. KwickTag checks that they agree. If a file's lists are out of step (some other tools, and an older KwickTag, could leave them that way), it shows the good list and marks the book *Chapters repaired - Save to fix the file*. One Save puts both lists right.
 
 ## Questions or Problems
 
