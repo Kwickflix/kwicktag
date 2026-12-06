@@ -25,7 +25,7 @@
 <a href="https://discord.gg/ruGAfxUmZ3"><img alt="Discord" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FruGAfxUmZ3%3Fwith_counts%3Dtrue&query=%24.approximate_member_count&suffix=%20members&style=for-the-badge&logo=discord&logoColor=white&label=discord&labelColor=2b2b2b&color=5865F2"></a>
 <a href="https://t.me/+8ifZv6x0sgAzOWE5"><img alt="Telegram" src="https://img.shields.io/badge/telegram-join-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=2b2b2b"></a>
 <a href="https://www.facebook.com/profile.php?id=61590978926218"><img alt="Facebook" src="https://img.shields.io/badge/facebook-follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=2b2b2b"></a>
-<a href="https://kwickplayer.tv/"><img alt="Website" src="https://img.shields.io/badge/website-kwickplayer.tv-1E7BD7?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=2b2b2b"></a>
+<a href="https://kwickflix.shop/index.php"><img alt="Website" src="https://img.shields.io/badge/website-kwickflix.shop-1E7BD7?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=2b2b2b"></a>
 </p>
 
 ![KwickTag](screenshots/main.png)
